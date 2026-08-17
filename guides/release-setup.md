@@ -13,7 +13,7 @@ One-time setup per project. Day-to-day release → [Release Process](/processes/
 
 | Component | Purpose |
 |---|---|
-| PyPI Account + 2FA | Own `mnemon-mcp` package. |
+| PyPI Account + 2FA | Own `mnemonn` package. |
 | PyPI Trusted Publishing | GitHub Actions publish via OIDC. No API keys. |
 | GitHub Actions Environment | Scope workflow. Add approval gates. |
 | TestPyPI Account | Sandbox E2E dry run. |
@@ -50,7 +50,7 @@ Trust GitHub Actions `publish-pypi.yml` in `paulushcgcj/mnemon`.
 1. [pypi.org](https://pypi.org) → **Your projects** → **Publishing**.
 2. **Add a new pending publisher**.
 3. Exact values:
-   - PyPI Project Name: `mnemon-mcp`
+   - PyPI Project Name: `mnemonn`
    - Owner: `paulushcgcj`
    - Repository name: `mnemon`
    - Workflow name: `publish-pypi.yml`
@@ -59,7 +59,7 @@ Trust GitHub Actions `publish-pypi.yml` in `paulushcgcj/mnemon`.
 
 ### Existing Project
 
-1. [pypi.org](https://pypi.org) → **Your projects** → `mnemon-mcp` → **Publishing**.
+1. [pypi.org](https://pypi.org) → **Your projects** → `mnemonn` → **Publishing**.
 2. **Add a new publisher**.
 3. Exact values:
    - Owner: `paulushcgcj`

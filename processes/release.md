@@ -118,10 +118,10 @@ Manual review: set `draft: true` in `release.yml` → publish via UI.
 GitHub Release publish → trigger `publish-pypi.yml`.
 Build + publish via OIDC. No tokens.
 Monitor: **Actions → Publish to PyPI**.
-Live: `https://pypi.org/project/mnemon-mcp/`
+Live: `https://pypi.org/project/mnemonn/`
 
 ```bash
-pip install mnemon-mcp
+uv tool install mnemonn
 ```
 
 ## Manual PyPI Publish
@@ -158,5 +158,5 @@ git push origin v2.0.0-rc.1
 PyPI show `2.0.0rc1`.
 
 ```bash
-pip install --pre mnemon-mcp
+uv tool install --pre mnemonn
 ```
