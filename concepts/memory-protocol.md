@@ -1,11 +1,3 @@
----
-type: Reference
-title: Memory Protocol
-description: Use when the user wants to save, store, or record something for future sessions (e.g. 'remember this', 'save this', 'don't forget'), at session start to load project context, or at session end to summarize the session.
-tags: [memory, protocol, mnemon, mcp, session]
-timestamp: 2026-08-17T00:00:00Z
----
-
 # Memory Protocol
 
 Durable protocol for persisting and reading project memory across sessions. Use it when the user wants to save, store, or record something for future sessions (e.g. "remember this", "save this", "don't forget"), at session start to load project context, or at session end to summarize the session.
@@ -134,6 +126,6 @@ When the Memory MCP is unavailable:
 - Treat Mnemon as private working memory.
 - Never fabricate `project_id` / `branch`.
 
-# Citations
+## References
 
-[1] [Open Knowledge Format (OKF) spec](https://github.com/GoogleCloudPlatform/knowledge-catalog/blob/main/okf/SPEC.md)
+- [Open Knowledge Format (OKF) spec](https://github.com/GoogleCloudPlatform/knowledge-catalog/blob/main/okf/SPEC.md)

@@ -1,13 +1,6 @@
----
-type: Guide
-title: Release Setup Guide
-description: One-time setup for PyPI OIDC Trusted Publishing and GitHub Actions.
-tags: [release, pypi, oidc, setup]
----
-
 # Release Setup Guide
 
-One-time setup per project. Day-to-day release → [Release Process](/processes/release.md).
+One-time setup per project. Day-to-day release → [Release Process](Release-Process).
 
 ## Setup Scope
 
@@ -114,7 +107,7 @@ No errors → ready.
 
 ## 9. First Release
 
-See [Release Process](/processes/release.md).
+See [Release Process](Release-Process).
 
 ```bash
 git checkout main && git pull

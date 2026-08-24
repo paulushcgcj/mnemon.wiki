@@ -1,10 +1,3 @@
----
-type: Process
-title: Release Process
-description: Automated release pipeline via git tags and Conventional Commits.
-tags: [release, git, pypi, ci]
----
-
 # Release Process
 
 Project use [Conventional Commits](https://www.conventionalcommits.org/) + [git-cliff](https://github.com/orhun/git-cliff). Git tags drive release.
@@ -53,7 +46,7 @@ uv tool install git-cliff
 
 ### 3. Configure PyPI Trusted Publishing
 
-See [Release Setup Guide](/guides/release-setup.md).
+See [Release Setup Guide](Release-Setup-Guide).
 
 ## Release Checklist
 
